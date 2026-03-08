@@ -1,0 +1,162 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Claire | Product Creator &amp; AI Education Explorer</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Barlow:wght@400;500;700&family=Gochi+Hand&display=swap"
+      rel="stylesheet"
+    />
+    <link rel="stylesheet" href="style.css" />
+  </head>
+  <body>
+    <main class="page" aria-label="Claire portfolio">
+      <div class="container">
+        <!-- Hero: Figma cover — emoji, title (softer), subtitle -->
+        <section class="section section--hero" id="hero" aria-label="Intro">
+          <p class="hero-emoji" aria-hidden="true">👋</p>
+          <h1 class="hero-title">
+            <span class="hero-title-light">Hi, I&apos;m</span> Claire
+          </h1>
+          <p class="hero-subtitle">
+            A product creator / AI education explorer from Beijing
+          </p>
+        </section>
+
+        <!-- Experience: Figma — section title then two side-by-side boards, each "Ed-tech explorer" + timeline -->
+        <section class="section section--experience" id="experience" aria-label="My Experience">
+          <header class="section-head section-head--center">
+            <p class="section-emoji" aria-hidden="true">🚢</p>
+            <h2 class="section-title">My Experience</h2>
+            <p class="section-subtitle">My journey through Ed-tech exploring on</p>
+          </header>
+
+          <div class="experience-boards" aria-label="Experience timeline">
+            <div class="experience-board">
+              <p class="experience-board-head">Ed-tech explorer</p>
+              <dl class="experience-list">
+                <div class="experience-row">
+                  <dt>2015</dt>
+                  <dd>
+                    <p class="experience-event-title">Interned at an Ed NGO</p>
+                    <p class="experience-org">21st Century Education Research Institute</p>
+                    <p class="experience-tags">#School quality #Compulsory education</p>
+                  </dd>
+                </div>
+                <div class="experience-row">
+                  <dt>2016–2018</dt>
+                  <dd>
+                    <p class="experience-event-title">Studied Int&apos;l Ed Management</p>
+                    <p class="experience-org">Vanderbilt University</p>
+                    <p class="experience-tags">#UN SDG #Quality education #HigherEd administration</p>
+                  </dd>
+                </div>
+                <div class="experience-row">
+                  <dt>2018–2019</dt>
+                  <dd>
+                    <p class="experience-event-title">Worked as a professional admission officer</p>
+                    <p class="experience-org">Duke Kunshan University</p>
+                    <p class="experience-tags">#College admission #Application #College fair</p>
+                  </dd>
+                </div>
+                <div class="experience-row">
+                  <dt>2019–2024</dt>
+                  <dd>
+                    <p class="experience-event-title">Explored EdTech practices</p>
+                    <p class="experience-org">TAL Education Group</p>
+                    <p class="experience-tags">#Gamified learning #Adaptive learning system #Live online classes</p>
+                  </dd>
+                </div>
+              </dl>
+            </div>
+            <div class="experience-board">
+              <p class="experience-board-head">Ed-tech explorer</p>
+              <dl class="experience-list">
+                <div class="experience-row">
+                  <dt>2024–2025</dt>
+                  <dd>
+                    <p class="experience-event-title">Created my own app</p>
+                    <p class="experience-org">Wanderlab.ai</p>
+                    <p class="experience-tags">#Startup #Gen AI #Mental health</p>
+                  </dd>
+                </div>
+                <div class="experience-row experience-row--now">
+                  <dt>Now</dt>
+                  <dd>
+                    <p class="experience-event-title">Define AI learning experience</p>
+                    <p class="experience-org">ByteDance</p>
+                    <p class="experience-tags">#AI empowered learning #Experience design #Self awareness</p>
+                  </dd>
+                </div>
+              </dl>
+            </div>
+          </div>
+        </section>
+
+        <!-- Products: vertical stack, image-led, same width -->
+        <section class="section section--products" id="products" aria-label="My Products">
+          <header class="section-head">
+            <p class="section-emoji" aria-hidden="true">🍃</p>
+            <h2 class="section-title">My Products</h2>
+            <p class="section-subtitle">Something I&apos;ve been exploring</p>
+          </header>
+
+          <div class="products-list">
+            <!-- Glimmo: portrait image left, text right (compact & intentional) -->
+            <article class="product product--glimmo">
+              <div class="product-media product-media--glimmo product-media--portrait">
+                <img src="images/glimmo.png" alt="Glimmo" />
+              </div>
+              <div class="product-copy">
+                <h3 class="product-name">Glimmo</h3>
+                <p class="product-tagline">An AI journal app for you &amp; me</p>
+              </div>
+            </article>
+
+            <!-- Academy of Legend: text left, image right (wider & horizontal) -->
+            <article class="product product--academy">
+              <div class="product-copy">
+                <h3 class="product-name">Academy of Legend</h3>
+                <p class="product-tagline">A gamified learning experience designed for kids</p>
+              </div>
+              <div class="product-media product-media--academy">
+                <img src="images/academy.png" alt="Academy of Legend" />
+              </div>
+            </article>
+
+            <!-- Muggle AI: portrait image left, text right (restrained) -->
+            <article class="product product--muggle">
+              <div class="product-media product-media--muggle product-media--portrait">
+                <img src="images/muggle.png" alt="Muggle AI" />
+              </div>
+              <div class="product-copy">
+                <h3 class="product-name">Muggle AI</h3>
+                <p class="product-tagline">A little AI chatbot</p>
+              </div>
+            </article>
+          </div>
+        </section>
+
+        <!-- Contact: final slide, same width, minimal -->
+        <section class="section section--contact" id="contact" aria-label="Contact">
+          <p class="contact-emoji" aria-hidden="true">🙌</p>
+          <h2 class="contact-title">Let&apos;s connect!</h2>
+          <div class="contact-info">
+            <p class="contact-email">
+              <span class="contact-label">Email</span>
+              <span class="contact-value">you@example.com</span>
+            </p>
+            <div class="contact-socials" aria-label="Social links placeholder">
+              <a class="social-link" href="#" aria-label="Instagram">IG</a>
+              <a class="social-link" href="#" aria-label="X">X</a>
+              <a class="social-link" href="#" aria-label="LinkedIn">in</a>
+            </div>
+          </div>
+        </section>
+      </div>
+    </main>
+  </body>
+</html>
